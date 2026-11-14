@@ -12,7 +12,8 @@
     "./package.json": "./package.json",
     "./client": "./client.js",
     "./host-primitives": "./ui-host-primitives.js",
-    "./orbit-popover": "./ui-orbit-popover.js"
+    "./orbit-popover": "./ui-orbit-popover.js",
+    "./qmd-watch": "./lib/qmd-watch.js"
   },
   "files": [
     "lib/index.js",
@@ -26,6 +27,7 @@
     "lib/state-migration.js",
     "lib/update.js",
     "lib/semver.js",
+    "lib/qmd-watch.js",
     "cordis.patch.yml",
     "README.md",
     "AGENTS.md",
