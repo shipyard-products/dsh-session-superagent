@@ -7,3 +7,8 @@
 - insert:
     - id: session-superagent
       name: dsh-session-superagent
+      config:
+        xworkmate:
+          enabled: true
+          taskboard: qmd
+          autoClaim: true

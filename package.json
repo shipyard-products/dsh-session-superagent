@@ -2,7 +2,7 @@
   "name": "dsh-session-superagent",
   "version": "0.11.0",
   "workspaces": ["packages/*"],
-  "description": "Session-level superagent for DeepSeek Harness: watch a GitHub repository and wake a session when something needs doing. Credentials never reach the model.",
+  "description": "XWorkmate Session SuperAgent for DeepSeek Harness: watch QMD TaskBoard and GitHub repositories, wake sessions autonomously with zero-credential leakage to models.",
   "type": "module",
   "main": "lib/index.js",
   "exports": {
@@ -72,12 +72,15 @@
     "superagent",
     "watcher",
     "github",
-    "automation"
+    "automation",
+    "xworkmate",
+    "xworkmate-agent",
+    "qmd-taskboard"
   ],
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/MYCF711/dsh-session-superagent.git"
+    "url": "git+https://github.com/ai-workspace-lab/dsh-session-superagent.git"
   },
   "dsh": {
     "bundle": {
@@ -90,6 +93,12 @@
       ]
     }
   },
+  "xworkmate": {
+    "component": "session-superagent",
+    "taskboard": "qmd",
+    "protocol": "qmd-v1",
+    "workspace": "ai-workspace-lab"
+  },
   "peerDependencies": {
     "@deepseek-ai/cordis": "^4.0.1"
   },
@@ -99,12 +108,13 @@
     }
   },
   "author": "MYCF711",
-  "homepage": "https://github.com/MYCF711/dsh-session-superagent#readme",
+  "homepage": "https://github.com/ai-workspace-lab/dsh-session-superagent#readme",
   "bugs": {
-    "url": "https://github.com/MYCF711/dsh-session-superagent/issues"
+    "url": "https://github.com/ai-workspace-lab/dsh-session-superagent/issues"
   },
   "bin": {
-    "dsh-zhuli": "bin/check.mjs"
+    "dsh-zhuli": "bin/check.mjs",
+    "xworkmate-superagent": "bin/check.mjs"
   },
   "devDependencies": {
     "semver": "7.8.6"

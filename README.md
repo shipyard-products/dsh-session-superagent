@@ -170,6 +170,16 @@ node scripts/check-pr-attribution.mjs --pr 49 --against 41 --repo MYCF711/dsh-se
 | DSH 原生 UI | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)、`$DSH_HOME/DSH-UI-official.md`、`docs/ui-decomp/` |
 | 图标 | [DSH-X/docs/icon-app.png](https://github.com/yyh-001/DSH-X/blob/Staging/docs/icon-app.png)（MIT） |
 
+## 上游溯源与开源声明 (Fork Base & Provenance)
+
+- **Fork Base (上游基线)**: [https://github.com/MYCF711/dsh-session-superagent](https://github.com/MYCF711/dsh-session-superagent)
+- **原作者 (Original Author)**: MYCF711
+- **目标组织与维护方 (Current Maintainer)**: [AI Workspace Lab](https://github.com/ai-workspace-lab) (XWorkmate Ecosystem)
+- **衍生演进说明**:
+  1. **XWorkmate 体系融入**：全面纳入 XWorkmate 生态规范与命名空间，提供 `xworkmate-superagent` 命令行入口与元数据声明；
+  2. **QMD TaskBoard 状态看板集成**：扩展支持 QMD 状态看板长轮询与并发任务原子抢占机制（`qmd-watch` / `task_claim`），防脑裂与重复认领；
+  3. **AI Desktop 与聚合网关协同**：深度协同 AI Desktop 与 AI 聚合网关（Caddy + New API + CPA），实现自动化长任务 WORK 模型（`claude-3-5-sonnet`, `deepseek-chat`）唤醒与执行。
+
 ## 许可
 
 MIT，见 [LICENSE](LICENSE)。
